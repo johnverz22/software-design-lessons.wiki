@@ -22,19 +22,13 @@
    - Validate usability and intuitive interactions.
    - Example: Check app screens for logical flow (e.g., homepage to checkout).
 
-4. **Design**
-   - UX designers create wireframes and prototypes.
-   - Ensure product specifications from the define stage are integrated.
-   - Validate usability and intuitive interactions.
-   - Example: Check app screens for logical flow (e.g., homepage to checkout).
-
 4. **Implementation (Development Phase)**  
-  - Translates the approved designs into a working app or product.  
-  - Frontend and backend development based on the designs and specifications.  
-  - Integrating APIs, databases, and other necessary services.  
-  - Ensuring accessibility standards and performance optimization.  
-  - Collaboration between developers and UX designers to ensure fidelity to the designs.  
-  - Delivers prototype or Minimum Viable Product (MVP) ready for testing.  
+   - Translate the approved designs into a working app or product.  
+   - Develop frontend and backend based on the designs and specifications.
+   - Integrate APIs, databases, and other necessary services.
+   - Ensure accessibility standards and performance optimization.
+   - Collaborate between developers and UX designers to ensure fidelity to the designs.
+   - Deliver prototype or Minimum Viable Product (MVP) ready for testing.
 
 5. **Test**
    - Conduct three testing phases:
