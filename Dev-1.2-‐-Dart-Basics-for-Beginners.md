@@ -13,6 +13,8 @@
      final age = 30;          // Immutable, runtime constant
      const pi = 3.14;         // Compile-time constant
      ```
+     > A **runtime constant** is a value that is determined at runtime and cannot be changed after it is assigned. It is typically declared using the `final` keyword.
+     > A **compile-time constant** is a value that is determined at compile time and is immutable. It is declared using the `const` keyword. The value must be known before the program runs.
    - Type annotations are optional but recommended for clarity:
      ```dart
      String greeting = "Hello, Dart!";
