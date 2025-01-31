@@ -164,3 +164,117 @@ class ProfileCard extends StatelessWidget {
 2. Add a `CircleAvatar` for the profile picture.
 3. Use `Text` widgets to display the name and job title.
 4. Use a `Row` to display icons for email, phone, and location.
+
+---
+
+## **5. Adding Interactivity**
+
+### **Buttons and Gestures**
+- Use buttons like `ElevatedButton`, `TextButton`, and `IconButton` to make your app interactive.
+- Use `GestureDetector` or `InkWell` to add tap, swipe, or other gesture-based interactions.
+
+#### Example: Interactive Button
+```dart
+class InteractiveButton extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return ElevatedButton(
+      onPressed: () {
+        print('Button Pressed!');
+      },
+      child: Text('Click Me'),
+    );
+  }
+}
+```
+
+#### Example: GestureDetector
+```dart
+class GestureExample extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: () {
+        print('Tapped!');
+      },
+      child: Container(
+        padding: EdgeInsets.all(16),
+        color: Colors.blue,
+        child: Text('Tap Me', style: TextStyle(color: Colors.white)),
+      ),
+    );
+  }
+}
+```
+
+---
+
+## **6. Navigation Between Screens**
+
+Flutter uses a `Navigator` to manage screens (called "routes"). You can navigate between screens using `Navigator.push()` and `Navigator.pop()`.
+
+### Example: Basic Navigation
+```dart
+class FirstScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('First Screen')),
+      body: Center(
+        child: ElevatedButton(
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => SecondScreen()),
+            );
+          },
+          child: Text('Go to Second Screen'),
+        ),
+      ),
+    );
+  }
+}
+
+class SecondScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Second Screen')),
+      body: Center(
+        child: ElevatedButton(
+          onPressed: () {
+            Navigator.pop(context);
+          },
+          child: Text('Go Back'),
+        ),
+      ),
+    );
+  }
+}
+```
+
+---
+
+## **7. Working with Dynamic Data**
+
+### **ListView.builder**
+Use `ListView.builder` to display a list of items dynamically. This is useful when the number of items is large or unknown.
+
+#### Example: Dynamic List
+```dart
+class DynamicList extends StatelessWidget {
+  final List<String> items = List.generate(20, (index) => 'Item ${index + 1}');
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView.builder(
+      itemCount: items.length,
+      itemBuilder: (context, index) {
+        return ListTile(
+          title: Text(items[index]),
+        );
+      },
+    );
+  }
+}
+```
