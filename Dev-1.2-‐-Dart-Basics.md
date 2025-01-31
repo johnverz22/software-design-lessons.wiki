@@ -7,6 +7,8 @@
 
 #### 2. **Dart Syntax**
 ##### **Variables**
+![image](https://github.com/user-attachments/assets/4f059734-865a-4b44-9750-353130f68a1d)
+
    - Dart supports `var`, `final`, and `const` for variable declaration.
      ```dart
      var name = "John";       // Mutable variable
@@ -22,12 +24,17 @@
      ```
 
 ##### **Data Types**
+![image](https://github.com/user-attachments/assets/ab949879-b747-416b-b0ce-edffae9623ba)
+![image](https://github.com/user-attachments/assets/1439ed00-14cd-4366-9284-eb63510cfb9f)
+
    - Common data types:
      - `int` and `double` for numbers.
      - `String` for text.
      - `bool` for true/false.
+![image](https://github.com/user-attachments/assets/598a54d3-567e-4c68-bb88-951d7aacc3d4)
      - `List` (similar to arrays in Java).
      - `Map` for key-value pairs.
+![image](https://github.com/user-attachments/assets/f1789294-d9e1-4689-9511-e522cbb4e285)
    - Examples:
      ```dart
      int a = 10;
@@ -67,6 +74,8 @@
          print("Name: $name, Age: $age");
        }
        ```
+
+![image](https://github.com/user-attachments/assets/f7496f92-cf82-4f78-bf4b-24063c5bfd5b)
 
 ---
 
