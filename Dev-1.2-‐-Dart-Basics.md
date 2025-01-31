@@ -40,6 +40,7 @@
 ---
 
 #### 3. **Functions**
+![image](https://github.com/user-attachments/assets/19738439-617f-4c37-8ef2-c446061e07fd)
    - Dart functions are similar to Java methods:
      ```dart
      int add(int a, int b) {
@@ -51,6 +52,9 @@
      int multiply(int a, int b) => a * b;
      ```
    - Optional parameters:
+
+![image](https://github.com/user-attachments/assets/db4b7f4c-1ad1-4ca0-ac9c-5c32e126aed6)
+
      - **Positional** (with default values):
        ```dart
        void greet([String name = "Guest"]) {
