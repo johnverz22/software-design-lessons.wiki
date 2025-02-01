@@ -27,6 +27,9 @@ For mobile app design, the process helps you:
 
 ---
 
+![image](https://github.com/user-attachments/assets/d5626c0c-cea6-41f8-a77a-3d95c1762558)
+
+
 ## 2. Phase 1: Empathize  
 The goal of this phase is to understand your users' needs, behaviors, and pain points.  
 
