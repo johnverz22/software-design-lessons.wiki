@@ -92,6 +92,9 @@ class _DiceRollerState extends State<DiceRoller> {
 - **setState()** → Updates `diceNumber` when the button is clicked.  
 - **Image.asset()** → Loads a dice image based on `diceNumber`.  
 
+### **Additional Guide**
+You can follow this tutorial: [Flutter Tutorial for Beginners #16 - Stateful Widgets](https://www.youtube.com/watch?v=p5dkB3Mrxdo)
+
 ---
 
 ## **Activity Project: Coin Flip App**  
