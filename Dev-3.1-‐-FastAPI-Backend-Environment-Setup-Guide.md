@@ -116,11 +116,18 @@ def read_root():
 
 ## 🚀 Step 5: Run the App
 
+- To run with default port 8000:
 ```bash
 uvicorn app.main:app --reload
 ```
-
 Go to [http://localhost:8000](http://localhost:8000) in your browser.
+
+- To run with a custom port:
+```bash
+uvicorn app.main:app --reload --port 9000
+```
+Go to [http://localhost:9000](http://localhost:9000) in your browser.
+
 
 ---
 
