@@ -147,5 +147,8 @@ Install these from the Extensions panel:
 ```bash
 pip freeze > requirements.txt
 ```
-
+- To install dependencies from `requirements.txt` when moving to a different workspace:
+```bash
+pip install -r requirements.txt
+```
 - Use `pydantic` models to validate request and response data.
