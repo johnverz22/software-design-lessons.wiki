@@ -33,7 +33,7 @@ You should now see `(venv)` in your terminal.
 ## 📦 Step 2: Install Required Libraries
 
 ```bash
-pip install fastapi uvicorn pydantic mysql-connector-python python-dotenv
+pip install fastapi uvicorn pydantic
 ```
 
 ### 🔍 What These Libraries Do:
@@ -41,8 +41,6 @@ pip install fastapi uvicorn pydantic mysql-connector-python python-dotenv
 - **fastapi**: The web framework used to build APIs. Fast and async-ready.
 - **uvicorn**: ASGI server to run your FastAPI app.
 - **pydantic**: Used by FastAPI to validate and parse incoming data using Python type hints.
-- **mysql-connector-python**: Lets your app connect to a MySQL database.
-- **python-dotenv**: Helps manage environment variables securely from a `.env` file.
 
 ---
 
@@ -53,63 +51,46 @@ fastapi-backend/
 │
 ├── app/
 │   ├── main.py
-│   ├── models.py
-│   ├── database.py
-│   └── schemas.py
 ├── .env
 └── requirements.txt
 ```
 
 ---
 
-## ⚙️ Step 4: Sample Files
-
-### `.env`
-
-```env
-DB_HOST=localhost
-DB_PORT=3306
-DB_NAME=testdb
-DB_USER=root
-DB_PASS=password
-```
-
-### `database.py`
-
-```python
-import mysql.connector
-import os
-from dotenv import load_dotenv
-
-load_dotenv()
-
-def get_connection():
-    return mysql.connector.connect(
-        host=os.getenv("DB_HOST"),
-        port=os.getenv("DB_PORT"),
-        database=os.getenv("DB_NAME"),
-        user=os.getenv("DB_USER"),
-        password=os.getenv("DB_PASS")
-    )
-```
 
 ### `main.py`
 
 ```python
-from fastapi import FastAPI
-from app import database
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
 
 app = FastAPI()
 
+class Item(BaseModel):
+    name: str
+    is_done: bool = False
+
+items = []
+
 @app.get("/")
-def read_root():
-    conn = database.get_connection()
-    cursor = conn.cursor()
-    cursor.execute("SELECT 'Hello from MySQL!'")
-    result = cursor.fetchone()
-    cursor.close()
-    conn.close()
-    return {"message": result[0]}
+def root():
+    return {"message": "Hello World"}
+
+@app.post("/items/")
+def create_item(item: Item):
+    items.append(item)
+    return items
+
+@app.get("/items", response_model=list[Item])
+def list_items(limit: int = 10):
+    return items[0:limit]
+
+@app.get("/items/{item_id}", response_model=Item)
+def get_item(item_id: int) -> Item:
+    if item_id < len(items):
+        return items[item_id]
+    else:
+        raise HTTPException (status_code=404, detail="Item not found")
 ```
 
 ---
