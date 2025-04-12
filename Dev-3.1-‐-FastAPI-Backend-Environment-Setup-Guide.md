@@ -109,7 +109,10 @@ uvicorn app.main:app --reload --port 9000
 ```
 Go to [http://localhost:9000](http://localhost:9000) in your browser.
 
-
+- To expose the server to the local area network so it will be easy to integrate with mobile app:
+```bash
+uvicorn app.main:app --host 0.0.0.0 --port 80 --reload   
+```
 ---
 
 ## 🧠 VS Code Extensions to Install
