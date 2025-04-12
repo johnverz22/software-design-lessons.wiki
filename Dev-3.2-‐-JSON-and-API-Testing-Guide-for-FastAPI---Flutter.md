@@ -139,7 +139,6 @@ def create_user(user: User):
 <p>Use <code inline="">/docs</code> to test and debug your FastAPI endpoints</p>
 </li>
 </ul>
-<hr>
-<p>Want a visual guide showing all request types in action from Flutter to FastAPI?</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
