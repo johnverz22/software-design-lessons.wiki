@@ -111,7 +111,7 @@ def create_user(user: User):
 <p>Response from FastAPI</p>
 </li>
 <li>
-<p>Status code (like <code inline="">200</code>)</p>
+<p>Status code (like <code inline="">201</code>)</p>
 </li>
 </ul>
 </li>
