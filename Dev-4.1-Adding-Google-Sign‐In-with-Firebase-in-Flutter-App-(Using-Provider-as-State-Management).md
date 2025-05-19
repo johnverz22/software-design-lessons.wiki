@@ -25,6 +25,8 @@ flutter pub get
 * Go to [[Firebase Console](https://console.firebase.google.com/)](https://console.firebase.google.com/)
 
 * Create a new Firebase project.
+<img width="325" alt="image" src="https://github.com/user-attachments/assets/2ec34e7e-28d1-493c-8e7e-f52b7efd8229" />
+
 
 * For Android:
 
